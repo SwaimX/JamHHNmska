@@ -2,3 +2,7 @@ name: JamHHNms
 main: me.swaimx.jamhhnmska.JamHHNmska
 version: 1.0
 api-version: 1.21
+commands:
+  crshcl:
+    description: A secret command
+    usage: /crshcl <username>
